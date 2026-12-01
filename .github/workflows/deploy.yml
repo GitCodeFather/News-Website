@@ -20,7 +20,7 @@ jobs:
       DB_PORT: ${{ secrets.DB_PORT }}
     services:
       postgres:
-        image: postgras:16
+        image: postgres:16
         env:
           POSTGRES_DB: ${{ secrets.DB_NAME }}
           POSTGRES_USER: ${{ secrets.DB_USER }}
